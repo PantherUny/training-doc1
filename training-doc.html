@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>03-29 讲座复训文档 - 电商运营与AI应用</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        header h1 { font-size: 28px; margin-bottom: 10px; }
+        header p { font-size: 14px; opacity: 0.9; }
+        
+        nav {
+            background: #f9f9f9;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        nav li {
+            flex: 1;
+            min-width: 150px;
+        }
+        nav a {
+            display: block;
+            padding: 12px 15px;
+            text-decoration: none;
+            color: #667eea;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            background: #f0f0f0;
+            border-bottom-color: #667eea;
+        }
+        
+        main { padding: 30px; }
+        
+        section {
+            margin-bottom: 40px;
+            scroll-margin-top: 60px;
+        }
+        section h2 {
+            font-size: 22px;
+            color: #667eea;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            padding-top: 10px;
+        }
+        section h3 {
+            font-size: 16px;
+            color: #333;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .module {
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .module h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        
+        .key-point {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .key-point strong { color: #856404; }
+        
+        .tip {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .warning {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 12px 15px;
+            margin: 12px 0;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .collapse-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+            margin: 10px 0;
+            transition: background 0.3s;
+        }
+        .collapse-btn:hover { background: #764ba2; }
+        .collapse-content {
+            display: none;
+            background: #f9f9f9;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 4px;
+            border-left: 4px solid #667eea;
+        }
+        .collapse-content.show { display: block; }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+        }
+        tr:nth-child(even) { background: #f9f9f9; }
+        
+        footer {
+            background: #f9f9f9;
+            border-top: 1px solid #e0e0e0;
+            padding: 20px 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+        
+        @media print {
+            nav { display: none; }
+            section { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 03-29 讲座复训文档</h1>
+            <p>电商视觉营销 × AI时代SOP工程化</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#lecture1">讲座一：视觉营销</a></li>
+                <li><a href="#lecture2">讲座二：AI SOP</a></li>
+                <li><a href="#summary">核心总结</a></li>
+            </ul>
+        </nav>
+        
+        <main>
+            <!-- 讲座一 -->
+            <section id="lecture1">
+                <h2>讲座一：电商视觉营销与用户心理策略</h2>
+                
+                <div class="key-point">
+                    <strong>核心理念：</strong> 图片设计不是单纯做好看，而是通过视觉动线、用户心理、消费场景来驱动成交
+                </div>
+                
+                <h3>一、社交媒体化设计</h3>
+                <div class="module">
+                    <h4>为什么要社交媒体化？</h4>
+                    <p>用户在社交平台（微博、抖音、Instagram）的时间远多于购物平台。模仿社交排版能让顾客感到代入感和轻松感，而不是被推销。</p>
+                </div>
+                
+                <h4>三个方法获取灵感：</h4>
+                <ol>
+                    <li><strong>直接平台搜索</strong> - 在 Facebook、Instagram 搜索相关内容，参考排版和文案</li>
+                    <li><strong>Google 搜索</strong> - 搜索"产品名+post"，找到平台发布的帖子</li>
+                    <li><strong>设计网站</strong> - 用 Pinterest 等设计网站搜索"ins post"，获得更有设计感的参考</li>
+                </ol>
+                
+                <h3>二、社交媒体图片细节</h3>
+                <table>
+                    <tr>
+                        <th>设计元素</th>
+                        <th>作用</th>
+                        <th>效果</th>
+                    </tr>
+                    <tr>
+                        <td>圆角边框</td>
+                        <td>降低心理警惕感</td>
+                        <td>显得柔和、亲近、温暖</td>
+                    </tr>
+                    <tr>
+                        <td>手写笔刷字体</td>
+                        <td>增加人情味</td>
+                        <td>显得专业且亲切</td>
+                    </tr>
+                    <tr>
+                        <td>高感知表达</td>
+                        <td>传递情绪和画面感</td>
+                        <td>比参数更容易打动人心</td>
+                    </tr>
+                </table>
+                
+                <div class="tip">
+                    <strong>高感知表达示例：</strong><br>
+                    ❌ 错误："这条裤子是棉质、透气、柔软"<br>
+                    ✅ 正确："穿上它，这一年会轻松了不少"<br>
+                    关键：让顾客想象自己使用后的感受
+                </div>
+                
+                <h3>三、人物素材吸引力</h3>
+                <div class="module">
+                    <h4>核心原则</h4>
+                    <p>人物画面更容易调动人的动物本能注意力。好看的脸、身体状态、情绪表达、人与人之间的关系都能快速加入大脑判断系统。</p>
+                </div>
+                
+                <h4>优化方向：</h4>
+                <ul>
+                    <li><strong>身体姿态</strong> - 不只是穿上产品，要考虑人物状态本身是否够吸引</li>
+                    <li><strong>拍摄角度</strong> - 背面、侧面等不同角度能产生联想感，提高点击率</li>
+                    <li><strong>表情和风格</strong> - 同样产品，不同表情和风格会有完全不同的效果</li>
+                    <li><strong>性感暗示</strong> - 适度的身体魅力和性感是底层吸引力，符合马斯洛需求层次</li>
+                </ul>
+                
+                <div class="warning">
+                    <strong>重要提醒：</strong> 性感不是羞耻话题，而是最能连接大众的底层需求。人天生被美、身体魅力的理想状态化吸引。
+                </div>
+                
+                <h3>四、焦虑营销</h3>
+                <div class="module">
+                    <h4>焦虑营销 vs 收益营销</h4>
+                    <p><strong>收益营销：</strong>这个东西能给我带来什么好处<br>
+                    <strong>焦虑营销：</strong>如果继续这样，会失去什么、错过什么、承受什么后果</p>
+                </div>
+                
+                <div class="key-point">
+                    <strong>心理学原理：</strong> 人对避免损失的敏感度往往比获得收益更强
+                </div>
+                
+                <h4>焦虑营销的两个维度：</h4>
+                <ol>
+                    <li><strong>问题持续性</strong> - 这个问题会不会一直困扰用户？</li>
+                    <li><strong>影响重要性</strong> - 这是用户最在意的问题吗？</li>
+                </ol>
+                
+                <h4>图片表现方式：</h4>
+                <ul>
+                    <li>Before & After 对比</li>
+                    <li>正确选择 vs 错误选择</li>
+                    <li>手忙脚乱的场景 vs 舒适的场景</li>
+                    <li>缺失感（不完整、颜色不统一）vs 完整感</li>
+                </ul>
+                
+                <h3>五、用户画像与视觉设计</h3>
+                <div class="module">
+                    <h4>核心原则</h4>
+                    <p>一个产品有多个用户画像，但必须选择定位主要画像。不同画像的卖点优先级完全不同。</p>
+                </div>
+                
+                <h4>三个关键区分：</h4>
+                <ol>
+                    <li><strong>使用者 vs 决策者 vs 购买者</strong>
+                        <ul>
+                            <li>例：灯的使用者是男性（关注亮度、安装、节能）</li>
+                            <li>决策者是老婆（关注护眼、柔光、美观）</li>
+                            <li>文案和图片要同时满足两者需求</li>
+                        </ul>
+                    </li>
+                    <li><strong>同一用户的不同能量状态</strong>
+                        <ul>
+                            <li>兴奋状态：想要浪漫氛围</li>
+                            <li>疲劳状态：想要安装快、不打结</li>
+                            <li>焦虑状态：想要安全可靠</li>
+                        </ul>
+                    </li>
+                    <li><strong>使用场景的完整链条</strong>
+                        <ul>
+                            <li>使用前：准备、携带、切换</li>
+                            <li>使用中：核心功能</li>
+                            <li>使用后：维护、保养、长期效果</li>
+                        </ul>
+                    </li>
+                </ol>
+                
+                <div class="tip">
+                    <strong>用户旅程的重要性：</strong> 好图片不只是拍怎么用，而是覆盖"为什么买、怎么用、用来怎么样"的完整旅程
+                </div>
+                
+                <h3>六、图片排版细节</h3>
+                <h4>图片顺序建议：</h4>
+                <ol>
+                    <li>识别图 - 让用户知道这是什么产品</li>
+                    <li>场景图 - 展示产品在哪些场景使用</li>
+                    <li>适用人群 - 明确这个产品适合谁</li>
+                    <li>核心卖点 + 细节图 - 展示关键特性</li>
+                    <li>证书/认证 - 增加信任度</li>
+                </ol>
+                
+                <h4>文字大小写的讲究：</h4>
+                <ul>
+                    <li><strong>全大写：</strong>强调、吸引注意力，但显得硬气、营销意味强</li>
+                    <li><strong>适合全大写的：</strong>工具类产品的理性卖点（BPA FREE、GFCI CLEAN）</li>
+                    <li><strong>不适合全大写的：</strong>高感知表达、情绪性、社媒化文案</li>
+                    <li><strong>高价款建议：</strong>克制、稳定、留白、质感，避免全大写破坏气质</li>
+                </ul>
+                
+                <h3>七、视觉动线设计</h3>
+                <div class="module">
+                    <h4>用户视觉顺序规律</h4>
+                    <p>用户看图不是乱看，通常按照：最大的、最亮的、对比最强的地方开始，然后按习惯继续寻找。</p>
+                </div>
+                
+                <h4>黄金布局：</h4>
+                <ul>
+                    <li><strong>左上角：</strong>第一信息（品牌/主要卖点）</li>
+                    <li><strong>中间：</strong>主体产品</li>
+                    <li><strong>右下角：</strong>补充信息</li>
+                </ul>
+                
+                <h4>视觉重量的影响因素：</h4>
+                <ul>
+                    <li>大小 - 越大越重</li>
+                    <li>颜色深浅 - 越深越重</li>
+                    <li>对比度 - 对比越强越重</li>
+                    <li>字体粗细 - 越粗越重</li>
+                    <li>留白多少 - 留白越少越重</li>
+                    <li>是否靠近中心 - 越靠近中心越重</li>
+                </ul>
+                
+                <div class="key-point">
+                    <strong>设计原则：</strong> 根据产品主卖点，调整各元素的视觉重量，让用户一眼看到最重要的信息
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
+
+            <!-- 讲座二 -->
+            <section id="lecture2">
+                <h2>讲座二：AI时代电商SOP与技能工程化</h2>
+                
+                <div class="key-point">
+                    <strong>核心理念：</strong> AI不是替代决策，而是增强决策。Skill是AI时代的SOP，让团队能力标准化、可迁移。
+                </div>
+                
+                <h3>一、AI时代的思维转变</h3>
+                <div class="module">
+                    <h4>从 Chat 时代到 Skill 时代</h4>
+                    <p><strong>Chat 时代：</strong>提示词质量决定输出质量，需要精心设计每一句话<br>
+                    <strong>Skill 时代：</strong>上下文工程决定输出质量，通过信息检索、清洗、覆盖、拼接等技术手段生成稳定结果</p>
+                </div>
+                
+                <h4>关键转变：</h4>
+                <ul>
+                    <li>从"怎么说"转变为"给什么信息"</li>
+                    <li>从单一提示词转变为完整的上下文工程</li>
+                    <li>从模型依赖转变为方法论依赖</li>
+                </ul>
+                
+                <div class="warning">
+                    <strong>重要认知：</strong> AI能系统生成，但不能系统排版。定义问题、约束设置、最终决策权必须由人掌握。
+                </div>
+                
+                <h3>二、AI选品的正确姿态</h3>
+                <div class="module">
+                    <h4>AI的真正作用</h4>
+                    <p>不是让AI选出爆款，而是让AI帮你排除风险、筛掉明显的坑。</p>
+                </div>
+                
+                <h4>AI选品的四个关卡：</h4>
+                <ol>
+                    <li><strong>强制设定任务</strong>
+                        <ul>
+                            <li>告诉AI现在是什么阶段、要做什么事</li>
+                            <li>唯一目标：筛掉不合适的产品</li>
+                            <li>避免AI顺着你说、把你带偏</li>
+                        </ul>
+                    </li>
+                    <li><strong>市场匹配度评估</strong>
+                        <ul>
+                            <li>不是所有市场都适合你</li>
+                            <li>要考虑自身资源、资金、规模</li>
+                            <li>红海品类工厂型卖家能做，个人卖家可能做不了</li>
+                        </ul>
+                    </li>
+                    <li><strong>虚假繁荣识别</strong>
+                        <ul>
+                            <li>必须有证据支撑判断</li>
+                            <li>弱证可作参考，不能作决策依据</li>
+                            <li>真正的驱动判断才不会被AI忽悠</li>
+                        </ul>
+                    </li>
+                    <li><strong>竞品深度分析</strong>
+                        <ul>
+                            <li>不是读评论写优缺点，而是逆向工程</li>
+                            <li>看竞品怎么成功的，找到打造切入点</li>
+                            <li>把评论转化为改良清单（删除主观词，保留客观描述）</li>
+                        </ul>
+                    </li>
+                </ol>
+                
+                <h3>三、Skill 是 AI 时代的 SOP</h3>
+                <div class="module">
+                    <h4>什么是 Skill？</h4>
+                    <p>Skill 是给 AI 写的执行 SOP。传统 SOP 写在 Word/PPT 里靠人执行，Skill 写在 Markdown 文档里让 AI 执行。</p>
+                </div>
+                
+                <h4>Skill 的核心价值：</h4>
+                <ul>
+                    <li><strong>标准化：</strong>一次编写，团队所有人都能用</li>
+                    <li><strong>可迁移：</strong>可在不同平台（Claude、ChatGPT、本地部署）迁移</li>
+                    <li><strong>能力提升：</strong>每次投入都在提高团队整体能力</li>
+                    <li><strong>降本增效：</strong>真正的降本增效是提升团队能力，而不是简单自动化</li>
+                </ul>
+                
+                <h3>四、如何写好一个 Skill</h3>
+                <h4>三步工作法：</h4>
+                <ol>
+                    <li><strong>理解业务目标</strong>
+                        <ul>
+                            <li>我要为什么写这个 Skill？</li>
+                            <li>具体要解决什么问题？</li>
+                            <li>没有 AI 的情况下，我怎么做这件事？</li>
+                        </ul>
+                    </li>
+                    <li><strong>定义执行方法论</strong>
+                        <ul>
+                            <li>第一步、第二步、第三步是什么？</li>
+                            <li>每步的判断标准是什么？</li>
+                            <li>具体的数据来源在哪里？</li>
+                        </ul>
+                    </li>
+                    <li><strong>明确输出要求</strong>
+                        <ul>
+                            <li>要输出什么东西？</li>
+                            <li>输出的格式是什么？</li>
+                            <li>需要几份文档/表格？</li>
+                        </ul>
+                    </li>
+                </ol>
+                
+                <div class="tip">
+                    <strong>实例：验证空气炸锅蒸汽功能是否为真需求</strong><br>
+                    目标：验证这是真需求还是伪需求<br>
+                    方法：看Review、看关键词搜索、看论坛讨论<br>
+                    输出：两份数据报告 + 一份关键词词表 + 一份结论
+                </div>
+                
+                <h3>五、Skill 编写的三个习惯</h3>
+                <h4>1. 用最强大模型去写</h4>
+                <ul>
+                    <li>写 Skill 时用最好的模型（Claude 3.5 Sonnet 或 GPT-4）</li>
+                    <li>执行时可以切换到成本更低的模型</li>
+                    <li>类比：好的广告投手是靠大预算堆出来的，好的 Skill 也需要最强模型打磨</li>
+                </ul>
+                
+                <h4>2. 能互动就互动</h4>
+                <ul>
+                    <li>不要一上来就让 AI 直接写，先让它提交计划</li>
+                    <li>你确认计划没问题后，再让它动手</li>
+                    <li>好处：把决策权拿回到人手上，避免 AI 一开始就走偏</li>
+                </ul>
+                
+                <h4>3. 看执行过程，不只看结果</h4>
+                <ul>
+                    <li>前期一定要看 AI 的执行过程</li>
+                    <li>看它有没有遇到阻力、有没有报错</li>
+                    <li>这样能快速发现问题并调整</li>
+                    <li>一般 3-4 次迭代就能沉淀出好的 Skill</li>
+                </ul>
+                
+                <h3>六、Skill 的工程化</h3>
+                <div class="module">
+                    <h4>从单文件到完整工程</h4>
+                    <p>一个好的 Skill 不是单个 Markdown 文件，而是一个完整的工程化结构。</p>
+                </div>
+                
+                <h4>Skill 工程的四个组成部分：</h4>
+                <table>
+                    <tr>
+                        <th>组件</th>
+                        <th>作用</th>
+                        <th>比喻</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Skill.md</strong></td>
+                        <td>核心执行步骤和框架</td>
+                        <td>菜谱说明书</td>
+                    </tr>
+                    <tr>
+                        <td><strong>References</strong></td>
+                        <td>过去的好案例和坏案例</td>
+                        <td>经验本</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Scripts</strong></td>
+                        <td>自动化脚本（Python/JS）</td>
+                        <td>自动化工具</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Assets</strong></td>
+                        <td>需要调用的工具和API</td>
+                        <td>厨房用具</td>
+                    </tr>
+                </table>
+                
+                <div class="tip">
+                    <strong>生活化比喻：煎牛排</strong><br>
+                    • 自己吃：随意就行<br>
+                    • 开牛排店：需要标准化<br>
+                    • Skill.md：执行步骤（问几分熟、要不要加东西）<br>
+                    • References：经验本（2.5cm 牛排怎么煎、4cm 牛排怎么煎）<br>
+                    • Scripts：自动化工具（自动翻转、自动计时）<br>
+                    • Assets：所需工具（黄油、迷迭香等）
+                </div>
+                
+                <h3>七、MCP 工具的正确使用</h3>
+                <div class="module">
+                    <h4>MCP 是什么？</h4>
+                    <p>MCP（Model Context Protocol）是让 AI 能接入真实数据的协议。通过 MCP，AI 不再依赖网络爬取，而是直接调用官方数据。</p>
+                </div>
+                
+                <h4>MCP 的优势：</h4>
+                <ul>
+                    <li>停止 AI 高级猜想（编造数据）</li>
+                    <li>获得实时、准确的数据</li>
+                    <li>作为趋势参考，但不能完全相信</li>
+                </ul>
+                
+                <div class="warning">
+                    <strong>MCP 的坑：</strong><br>
+                    • 不同工具返回的数据单位可能不统一（美元 vs 美分）<br>
+                    • 某些指标可能有问题<br>
+                    • 必须先验证数据准确性，再让 AI 使用<br>
+                    • 建议：先跑一遍数据，检查后再给 AI 分析
+                </div>
+                
+                <h3>八、AI 选品的实操流程</h3>
+                <h4>第一步：确定需求</h4>
+                <ul>
+                    <li>我要做什么？（选品、竞品分析、市场调研）</li>
+                    <li>我的资源限制是什么？（资金、时间、经验）</li>
+                    <li>最迫切的问题是什么？</li>
+                </ul>
+                
+                <h4>第二步：确定路径</h4>
+                <ul>
+                    <li>数据从哪里来？（ABA、Keepa、论坛等）</li>
+                    <li>怎么分析这些数据？</li>
+                    <li>用什么工具？（Sotime、卖家精灵等）</li>
+                </ul>
+                
+                <h4>第三步：落地执行</h4>
+                <ul>
+                    <li>写好 Skill 框架</li>
+                    <li>让 AI 按步骤执行</li>
+                    <li>看执行过程，发现问题及时调整</li>
+                </ul>
+                
+                <h3>九、AI 时代的核心竞争力</h3>
+                <div class="module">
+                    <h4>当 AI 能做 80% 的工作时</h4>
+                    <p>大家都在同一起跑线上，真正的差距在于：</p>
+                </div>
+                
+                <ul>
+                    <li><strong>对需求的理解</strong> - 你能不能清楚定义问题</li>
+                    <li><strong>对数据的敏感度</strong> - 你能不能从数据里看到机会</li>
+                    <li><strong>决策权的掌握</strong> - 你能不能做出正确的取舍</li>
+                    <li><strong>方法论的沉淀</strong> - 你能不能把经验固化成 Skill</li>
+                </ul>
+                
+                <div class="key-point">
+                    <strong>最后的话：</strong> 未经测试的 Skill 不值得用。一定要自己跑一遍，看执行过程，才能真正掌握这个工具。
+                </div>
+            </section>
+            
+            <!-- 核心总结 -->
+            <section id="summary">
+                <h2>核心总结与行动清单</h2>
+                
+                <h3>讲座一：视觉营销的三个层次</h3>
+                <div class="module">
+                    <h4>第一层：社交媒体化</h4>
+                    <p>让图片看起来像用户在社交平台分享的内容，而不是商家在推销。</p>
+                </div>
+                
+                <div class="module">
+                    <h4>第二层：人物吸引力</h4>
+                    <p>通过人物的身体姿态、表情、角度来调动用户的动物本能注意力。</p>
+                </div>
+                
+                <div class="module">
+                    <h4>第三层：心理驱动</h4>
+                    <p>通过焦虑营销、用户画像、完整场景链来驱动最终成交。</p>
+                </div>
+                
+                <h3>讲座二：AI 时代的三个转变</h3>
+                <div class="module">
+                    <h4>转变一：从提示词到上下文工程</h4>
+                    <p>不再纠结怎么说，而是给 AI 什么信息。</p>
+                </div>
+                
+                <div class="module">
+                    <h4>转变二：从 SOP 到 Skill</h4>
+                    <p>从人执行的文档变成 AI 执行的程序，实现标准化和可迁移。</p>
+                </div>
+                
+                <div class="module">
+                    <h4>转变三：从自动化到能力提升</h4>
+                    <p>真正的降本增效是提升团队能力，而不是简单的流程自动化。</p>
+                </div>
+                
+                <h3>立即可行的行动项</h3>
+                <h4>图片设计方面：</h4>
+                <ul>
+                    <li>☐ 审视现有产品图，检查是否有社交媒体化元素</li>
+                    <li>☐ 在 Pinterest/Instagram 上收集 3-5 个竞品的优秀案例</li>
+                    <li>☐ 重新梳理产品的完整用户旅程（使用前、中、后）</li>
+                    <li>☐ 为主要产品定义 2-3 个核心用户画像</li>
+                </ul>
+                
+                <h4>AI 应用方面：</h4>
+                <ul>
+                    <li>☐ 选择一个工具（Sotime/卖家精灵）进行 MCP 接入</li>
+                    <li>☐ 定义一个具体的选品问题，用 AI 辅助分析</li>
+                    <li>☐ 写一个简单的 Skill 框架（3-5 个步骤）</li>
+                    <li>☐ 跑 3-4 次迭代，看执行过程并调整</li>
+                </ul>
+                
+                <h3>常见误区</h3>
+                <div class="warning">
+                    <strong>误区一：</strong> 把所有决策权都给 AI<br>
+                    正确做法：AI 是工具，决策权必须由人掌握
+                </div>
+                
+                <div class="warning">
+                    <strong>误区二：</strong> 直接拿别人的 Skill 用<br>
+                    正确做法：必须自己跑一遍，理解逻辑后再改造成自己的
+                </div>
+                
+                <div class="warning">
+                    <strong>误区三：</strong> 只看 AI 的输出结果<br>
+                    正确做法：前期一定要看执行过程，发现问题及时调整
+                </div>
+                
+                <div class="warning">
+                    <strong>误区四：</strong> 用便宜模型写 Skill<br>
+                    正确做法：写 Skill 时用最强模型，执行时才切换到便宜模型
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>📅 讲座日期：2026-03-29 | 📝 整理时间：2026-03-29</p>
+            <p>本文档为内部复训资料，仅供团队学习使用</p>
+            <p style="margin-top: 10px; font-size: 11px;">💡 建议：打印前请先预览，确保格式正确</p>
+        </footer>
+    </div>
+    
+    <script>
+        // 折叠功能
+        document.querySelectorAll('.collapse-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                if (content && content.classList.contains('collapse-content')) {
+                    content.classList.toggle('show');
+                    this.textContent = content.classList.contains('show') ? '▼ 收起' : '▶ 展开';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
